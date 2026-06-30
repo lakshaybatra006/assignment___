@@ -20,9 +20,9 @@ const InterviewStateAnnotation = Annotation.Root({
 
 // Initialize our lightning-fast Groq LLM
 const model = new ChatGroq({
-  apiKey: process.env.GROQ_API_KEY,
-  modelName: "llama-3.3-70b-versatile",
-  temperature: 0.4,
+  apiKey: process.env.GROQ_API_KEY, // Ensure this env variable is set in Vercel!
+  model: "llama-3.3-70b-versatile",  // 🎯 CHANGED FROM modelName TO model
+  temperature: 0.7,
 });
 
 // 2. Define Node 1: Introduction Phase
